@@ -1,0 +1,1 @@
+"""Text-to-SQL: Natural language query engine for Black Friday sales analytics."""
